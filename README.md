@@ -24,19 +24,6 @@ mvn clean test
 mvn clean package
 ```
 
-### Run an example
-
-Build the project first, then run an example from the repository root:
-
-```bat
-java -cp target\classes Abstraction.Test
-java -cp target\classes Interface.Test
-java -cp target\classes JavaCollection.List.ListDemo
-java -cp target\classes java_Streams.FilterDemo
-```
-
-Each demo is independent and can be run separately.
-
 ## 📚 Topics Covered
 
 ### Object-Oriented Programming
@@ -59,6 +46,10 @@ Each demo is independent and can be run separately.
 - `filter`, `map`, and `flatMap`
 - `distinct`, `count`, and `limit`
 - `min`, `max`, and `reduce`
+- Sorting streams in natural and reverse order
+- `anyMatch`, `allMatch`, and `noneMatch`
+- `findFirst` and `findAny`
+- Sequential and parallel stream processing
 - Converting streams to arrays and collections
 
 ## 📂 Project Structure
@@ -92,7 +83,7 @@ src/
 | `JavaCollection.Set` | Set implementations and iteration | `SetDemo` |
 | `JavaCollection.Map` | Map insertion, retrieval, and iteration | `HashMapDemo` |
 | `collection_Collections` | `Collection` and `Collections` usage | `CollectionDemo` |
-| `java_Streams` | Stream transformations and terminal operations | `FilterDemo`, `MapDemo`, `FlatMapDemo`, `Min_Max_Demo` |
+| `java_Streams` | Stream transformations and terminal operations | `FilterDemo`, `MapDemo`, `FlatMapDemo`, `Min_Max_Demo`, `SortedDemo`, `MatchDemo`, `FindDemo`, `ParallelStreamDemo` |
 | `TestDemoProject.TestDemoProject` | General Java collection practice | `App` |
 
 ## 🛠️ Configuration
